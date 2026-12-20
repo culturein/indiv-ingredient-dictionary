@@ -16,6 +16,7 @@
 - 최근 5년 활성 원료 687건 (85.24%) · 미확인 119건 · 제조+수입 386 · 품목제조보고만 206 · 수입신고만 95
 - 활성 점검 기준일 2026-12-20 · 최근 5년 창 2021-12-20 ~ 2026-12-20
 - 활성 점검 범위·한계: 건강기능식품 품목제조신고(I0030) 중 보고일자 2021-12-20~2026-12-20 27,932건, 건강기능식품 생산실적 2025년 46,271건, 수입신고 수입량 2026년 1~12월 스냅샷 541,016건(품목명 160,846개)을 대조했습니다. 데이터 미보유 기간(2021~2024년 생산실적, 2025년 이전 수입신고)과 원료명 표기 차이로 실제로는 유통·수입 중이어도 '미확인'으로 표시될 수 있습니다.
+- 기능성 문구 보완 44건 (공공API 6건 · 식품안전나라 「건강기능식품 원료별 정보」 게시판 38건) · 미등록 2건 · 보완 기준일 2026-12-20
 
 ### 최근 5년 활성 상태 점검 (인정 연도별)
 
@@ -81,31 +82,31 @@
 
 | 키워드 | 건수 | 비중 |
 |---|---:|---:|
-| 체지방 | 122 | 15.14% |
-| 피부 | 86 | 10.67% |
-| 기억력·인지 | 69 | 8.56% |
-| 관절·연골 | 68 | 8.44% |
+| 체지방 | 129 | 16.0% |
+| 피부 | 91 | 11.29% |
+| 기억력·인지 | 74 | 9.18% |
+| 관절·연골 | 72 | 8.93% |
 | 장 건강 | 64 | 7.94% |
-| 눈 건강 | 46 | 5.71% |
-| 면역 | 44 | 5.46% |
-| 혈당 | 39 | 4.84% |
-| 간 건강 | 37 | 4.59% |
-| 여성 건강 | 35 | 4.34% |
-| 갱년기 | 30 | 3.72% |
-| 스트레스 | 29 | 3.6% |
+| 눈 건강 | 50 | 6.2% |
+| 면역 | 46 | 5.71% |
+| 간 건강 | 40 | 4.96% |
+| 혈당 | 40 | 4.96% |
+| 여성 건강 | 36 | 4.47% |
+| 갱년기 | 31 | 3.85% |
+| 스트레스 | 31 | 3.85% |
 | 콜레스테롤 | 25 | 3.1% |
 | 피로 | 25 | 3.1% |
-| 혈압 | 22 | 2.73% |
+| 혈압 | 23 | 2.85% |
 | 항산화 | 18 | 2.23% |
-| 근력 | 14 | 1.74% |
+| 근력 | 16 | 1.99% |
 | 골밀도 | 11 | 1.36% |
+| 수면 | 9 | 1.12% |
 | 남성 건강 | 8 | 0.99% |
-| 수면 | 8 | 0.99% |
 | 성장 | 6 | 0.74% |
 | 운동수행 | 5 | 0.62% |
 | 구강 | 1 | 0.12% |
 
-보조: 2개 이상 키워드 해당 119건 · 미분류 122건 · 기능성 문구 미기재 46건 · '기타기능' 표기 184건
+보조: 2개 이상 키워드 해당 126건 · 미분류 90건 · 기능성 문구 미기재 2건 · '기타기능' 표기 185건
 
 ### 업체별 보유 원료 상위 30곳
 
@@ -146,49 +147,49 @@
 
 ## 전체 원료 인덱스 (806건, 최신 인정일 순)
 
-형식: `인정번호 | 원료명 | 인정업체 | 인정일자 | 기능성 키워드 | 기능성 요약 | 출처 | 활성 | Markdown URL`
+형식: `인정번호 | 원료명 | 인정업체 | 인정일자 | 기능성 키워드 | 기능성 요약(보완 포함) | 출처 | 활성 | Markdown URL`
 
 활성 표기: `활성(제조+수입)` / `활성(품목제조보고)` / `활성(수입신고)` / `미확인` — 점검 기준일 2026-12-20
 
-- 제2026-41호 | 레몬버베나·히비스커스추출복합물 | 수안뉴트라코리아 주식회사 | 2026.11.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-41.md
-- 제2026-40호 | 2’-O-푸코실락토오스(2’-FL) | (주)에이피테크놀로지 | 2026.11.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-40.md
-- 제2026-39호 | 어린배추출물 | (주)바이오포트코리아 | 2026.11.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-39.md
-- 제2026-38호 | 노루궁뎅이버섯추출분말 | (주)두본(서울지점) | 2026.11.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-38.md
-- 제2026-37호 | 병풀추출물 | 주식회사 쓰리에이치랩스 | 2026.11.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-37.md
-- 제2026-36호 | 계피줄기껍질추출물 | 주식회사 씨에이치랩스 | 2026.11.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-36.md
-- 제2026-35호 | 왕느릅나무껍질추출분말(E50) | 주식회사 닥터오레고닌 | 2026.11.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-35.md
-- 제2026-42호 | 증숙생강추출분말(GGE03) | 주식회사 쓰리에이치랩스 | 2026.11.24 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-42.md
-- 제2026-34호 | 천마추출물 | 전북특별자치도농업기술원 | 2026.10.01 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-34.md
-- 제2026-33호 | Lacticaseibacillus paracasei subsp. paracasei ABF21013 프로바이오틱스(ACE-01) | (주)에이스바이옴 | 2026.10.01 | 장 건강 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-33.md
-- 제2026-32호 | 황칠나무잎추출물 | 네오그린 | 2026.10.01 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-32.md
-- 제2026-31호 | 황칠나무잎추출물 | 롯데웰푸드(주) | 2026.10.01 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-31.md
+- 제2026-41호 | 레몬버베나·히비스커스추출복합물 | 수안뉴트라코리아 주식회사 | 2026.11.25 | 체지방 | 체지방 감소에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-41.md
+- 제2026-40호 | 2’-O-푸코실락토오스(2’-FL) | (주)에이피테크놀로지 | 2026.11.25 | 기억력·인지 | 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-40.md
+- 제2026-39호 | 어린배추출물 | (주)바이오포트코리아 | 2026.11.25 | 미분류 | 기관, 기관지 상태(기침ㆍ가래 등) 개선에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-39.md
+- 제2026-38호 | 노루궁뎅이버섯추출분말 | (주)두본(서울지점) | 2026.11.25 | 기억력·인지 | 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-38.md
+- 제2026-37호 | 병풀추출물 | 주식회사 쓰리에이치랩스 | 2026.11.25 | 피부 | 피부보습에 도움을 줄 수 있음 자외선에 의한 피부손상으로부터 피부 건강 유지에 도움을 줄 수 있음 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-37.md
+- 제2026-36호 | 계피줄기껍질추출물 | 주식회사 씨에이치랩스 | 2026.11.25 | 미분류 | 위 점막을 보호하여 위 건강에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-36.md
+- 제2026-35호 | 왕느릅나무껍질추출분말(E50) | 주식회사 닥터오레고닌 | 2026.11.25 | 근력 | 노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음 노화로 인해 감소될 수 있는 근기능 유지에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-35.md
+- 제2026-42호 | 증숙생강추출분말(GGE03) | 주식회사 쓰리에이치랩스 | 2026.11.24 | 미분류 | 위 점막을 보호하여 위 건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-42.md
+- 제2026-34호 | 천마추출물 | 전북특별자치도농업기술원 | 2026.10.01 | 기억력·인지 | 기억력 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-34.md
+- 제2026-33호 | Lacticaseibacillus paracasei subsp. paracasei ABF21013 프로바이오틱스(ACE-01) | (주)에이스바이옴 | 2026.10.01 | 피부, 장 건강 | 피부 보습에 도움을 줄 수 있음 자외선에 의한 피부손상으로부터 피부건강 유지에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-33.md
+- 제2026-32호 | 황칠나무잎추출물 | 네오그린 | 2026.10.01 | 미분류 | 잇몸 건강에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-32.md
+- 제2026-31호 | 황칠나무잎추출물 | 롯데웰푸드(주) | 2026.10.01 | 미분류 | 잇몸 건강에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-31.md
 - 제2026-30호 | 무청추출분말(RGE) | 주식회사 함소아제약 익산공장 | 2026.10.01 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-30.md
 - 제2026-29호 | 목련꽃봉오리추출물 | 주식회사 뉴온 | 2026.10.01 | 미분류 | (국문) 잇몸 건강에 도움을 줄 수 있음 (영문) May help to improve gum health | 병합 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-29.md
-- 제2026-28호 | 차즈기추출물 | 보람바이오주식회사 | 2026.10.01 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-28.md
-- 제2026-27호 | 블랙라즈베리한속단추출복합분말 | (주)나일랜드 | 2026.08.27 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-27.md
-- 제2026-26호 | Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물(LB101 | 피비엘바이오랩 주식회사 | 2026.08.27 | 장 건강 | 기능성 문구 미기재 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-26.md
+- 제2026-28호 | 차즈기추출물 | 보람바이오주식회사 | 2026.10.01 | 기억력·인지 | 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-28.md
+- 제2026-27호 | 블랙라즈베리한속단추출복합분말 | (주)나일랜드 | 2026.08.27 | 근력 | 노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-27.md
+- 제2026-26호 | Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물(LB101 | 피비엘바이오랩 주식회사 | 2026.08.27 | 눈 건강, 장 건강 | 건조한 눈을 개선하여 눈 건강에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-26.md
 - 제2026-25호 | 고소애가수분해물 | 주식회사 한미양행 | 2026.08.27 | 근력 | (국문) 노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음 (영문) May help to maintain muscle strength affected… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-25.md
 - 제2026-24호 | 돼지뇌효소가수분해물 | 유니메드제약(주) | 2026.08.26 | 기억력·인지 | (국문) 기억력 개선에 도움을 줄 수 있음 (영문) May help to improve memory | 병합 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-24.md
-- 제2026-23호 | 연어코연골추출물 | 종근당건강(주) | 2026.07.03 | 관절·연골 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-23.md
+- 제2026-23호 | 연어코연골추출물 | 종근당건강(주) | 2026.07.03 | 관절·연골, 피부 | 피부 보습에 도움을 줄 수 있음 자외선에 의한 피부손상으로부터 피부건강 유지에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-23.md
 - 제2026-22호 | Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합 | 주식회사 헥토헬스케어 | 2026.07.03 | 체지방, 장 건강 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-22.md
 - 제2026-21호 | 하고초추출분말 | (주)휴온스엔 | 2026.07.03 | 미분류 | (국문) 전립선 건강의 유지에 도움을 줄 수 있음 (영문) May help to maintain prostate health | 병합 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-21.md
-- 제2026-20호 | 감태추출물 | 한국식품연구원 | 2026.05.18 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-20.md
+- 제2026-20호 | 감태추출물 | 한국식품연구원 | 2026.05.18 | 스트레스 | 스트레스로 인한 긴장완화에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-20.md
 - 제2026-19호 | 프로바이오틱스(Lactiplantibacillus plantarum Q180)·미세조류(Phaeodactylum tricornutum) 복합물(CKDB- | (주)종근당바이오 | 2026.05.18 | 체지방, 장 건강 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-19.md
 - 제2026-18호 | 자색옥수수속대·포엽추출분말 | (주)메디언스 | 2026.05.18 | 눈 건강 | (국문) 건조한 눈을 개선하여 눈 건강에 도움을 줄 수 있음 (영문) May help to maintain eyes healthy by relieving dry… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-18.md
-- 제2026-17호 | 찔레나무뿌리추출물(RosaFlora®) | 주식회사 유한건강생활 | 2026.05.18 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-17.md
+- 제2026-17호 | 찔레나무뿌리추출물(RosaFlora®) | 주식회사 유한건강생활 | 2026.05.18 | 체지방 | 체지방 감소에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-17.md
 - 제2026-16호 | 콘드로이친황산염 | 고려은단헬스케어 주식회사 | 2026.04.15 | 관절·연골 | (국문) 관절 및 연골 건강에 도움을 줄 수 있음 (영문) May help to maintain joint and cartilage health | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-16.md
-- 제2026-15호 | 해바라기종자추출물 | 대한켐텍 주식회사 | 2026.04.15 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-15.md
-- 제2026-14호 | Lactobacillus delbrueckii subsp. lactis CKDB001 프로바이오틱스 | 주식회사 지놈앤컴퍼니 | 2026.04.15 | 장 건강 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-14.md
+- 제2026-15호 | 해바라기종자추출물 | 대한켐텍 주식회사 | 2026.04.15 | 체지방 | 체지방 감소에 도움을 줄 수 있음 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-15.md
+- 제2026-14호 | Lactobacillus delbrueckii subsp. lactis CKDB001 프로바이오틱스 | 주식회사 지놈앤컴퍼니 | 2026.04.15 | 장 건강, 기억력·인지 | 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-14.md
 - 제2026-13호 | Lactobacillus delbrueckii subsp. lactis CKDB001 프로바이오틱스 | (주)종근당바이오 | 2026.04.15 | 장 건강, 기억력·인지 | (국문) 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 (영문) May help to improve cognitive function affected… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-13.md
 - 제2026-12호 | 구기자나무뿌리껍질추출분말 | (주)가피바이오 | 2026.04.15 | 미분류 | (국문) 잇몸 건강에 도움을 줄 수 있음 (영문) May help to improve gum health | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-12.md
-- 제2026-11호 | 오미자추출대두복합물 | 문경오미자향토산업육성사업단 | 2026.04.15 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-11.md
+- 제2026-11호 | 오미자추출대두복합물 | 문경오미자향토산업육성사업단 | 2026.04.15 | 혈당 | 식후 혈당 상승 억제에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-11.md
 - 제2026-10호 | Latilactobacillus sakei K040706 열처리배양건조물(노바사케이) | 주식회사 노바렉스 | 2026.04.15 | 면역 | (국문) 면역기능 증진에 도움을 줄 수 있음 (영문) May help to improve immune function | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-10.md
 - 제2026-9호 | 마리골드꽃추출물(지아잔틴함유) | 대한켐텍 주식회사 | 2026.04.15 | 미분류 | 「건강기능식품의 기준 및 규격」제3.2.2-26 마리골드꽃추출물에 따름 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-9.md
 - 제2026-8호 | 삽주추출분말 | (주)가피바이오 | 2026.04.15 | 미분류 | (국문) 기관·기관지 상태(기침·가래 등) 개선에 도움을 줄 수 있음 (영문) May help to improve trachea·bronchi condition… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-8.md
 - 제2026-7호 | 파비플로라생강뿌리추출물 | 마루온 주식회사 | 2026.04.15 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-7.md
 - 제2026-6호 | Weissella confusa WIKIM51 프로바이오틱스(Wilac D001) | (주)팜스빌 | 2026.02.09 | 체지방, 장 건강 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-6.md
 - 제2026-5호 | Bacillus coagulans BC99 프로바이오틱스 | 주식회사 노바렉스 | 2026.02.09 | 장 건강 | (국문) 배변활동 원활에 도움을 줄 수 있음 (영문) May help to improve bowel movement | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-5.md
-- 제2026-4호 | 레몬버베나추출물 | 코스맥스바이오(주) | 2026.02.09 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-4.md
+- 제2026-4호 | 레몬버베나추출물 | 코스맥스바이오(주) | 2026.02.09 | 수면 | 수면의 질 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-4.md
 - 제2026-3호 | 포도블루베리추출혼합분말 | 주식회사 푸가 | 2026.02.09 | 기억력·인지 | (국문) 기억력 개선에 도움을 줄 수 있음 (영문) May help to improve memory | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-3.md
 - 제2026-2호 | Weissella cibaria CMU 프로바이오틱스 | ㈜오라틱스 | 2026.02.09 | 장 건강 | (국문) 잇몸건강에 도움을 줄 수 있음 (영문) May help to improve gum health | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-2.md
 - 제2026-1호 | Lactococcus lactis subsp. lactis CAB701 프로바이오틱스 | (주)비케이바이오 | 2026.02.06 | 체지방, 장 건강 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-1.md
@@ -202,33 +203,33 @@
 - 제2025-65호 | 사프란추출물(AffronⓇ) | 주식회사 현대바이오랜드 안산 | 2025.12.24 | 스트레스 | 스트레스로 인한 긴장 완화에 도움을 줄 수 있음 | 병합 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-65.md
 - 제2025-64호 | 마르멜로추출물 | 주식회사 비엔지 | 2025.11.17 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-64.md
 - 제2025-63호 | 콘드로이친황산염 | 대한켐텍 주식회사 | 2025.11.17 | 관절·연골 | (국문) 관절 및 연골 건강에 도움을 줄 수 있음 (영문) May help to maintain joint and cartilage health | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-63.md
-- 제2025-62호 | 어린도두꼬투리추출물 | 국립식량과학원 | 2025.11.17 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-62.md
-- 제2025-61호 | 어린도두꼬투리추출물 | 고려대학교 세종산학협력단 | 2025.11.17 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-61.md
+- 제2025-62호 | 어린도두꼬투리추출물 | 국립식량과학원 | 2025.11.17 | 면역 | 면역과민반응에 의한 코상태 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-62.md
+- 제2025-61호 | 어린도두꼬투리추출물 | 고려대학교 세종산학협력단 | 2025.11.17 | 면역 | 면역과민반응에 의한 코상태 개선에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-61.md
 - 제2025-60호 | 어린도두꼬투리추출물 | 대상웰라이프(주) | 2025.11.17 | 면역 | (국문) 면역과민반응에 의한 코상태 개선에 도움을 줄 수 있음 (영문) May help to improve nasal condition caused by hyp… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-60.md
 - 제2025-59호 | 보리수나무열매추출물(Elaea) | (주)옥천당 | 2025.11.17 | 피부 | (국문) ① 피부 보습에 도움을 줄 수 있음 ② 자외선에 의한 피부손상으로부터 피부건강 유지에 도움을 줄 수 있음. (영문) ① May help to maint… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-59.md
 - 제2025-58호 | Lactiplantibacillus plantarum ATG-K2 프로바이오틱스 | (주)에이투젠 부설연구소 | 2025.11.17 | 체지방, 장 건강 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-58.md
-- 제2025-57호 | 서목태추출물(SMTG®) | 주식회사 위랩 | 2025.11.17 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-57.md
+- 제2025-57호 | 서목태추출물(SMTG®) | 주식회사 위랩 | 2025.11.17 | 눈 건강 | (국문) 건조한 눈을 개선하여 눈 건강에 도움을 줄 수 있음 (영문) May help to maintain eyes healthy by relieving dry… | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-57.md
 - 제2025-56호 | 피롤로퀴놀린퀴논이나트륨염(NOVAQ®) | 주식회사 노바렉스 | 2025.11.17 | 기억력·인지 | (국문) 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 (영문) May help to improve cognitive function affected… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-56.md
 - 제2025-55호 | Latilactobacillus sakei LB-P12 프로바이오틱스 | 주식회사 리스큐어바이오 | 2025.10.16 | 관절·연골, 장 건강 | (국문) 관절건강에 도움을 줄 수 있음 (영문) May help to maintain healthy joint | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-55.md
 - 제2025-54호 | 강황추출물 | 주식회사 녹십자웰빙 | 2025.10.16 | 기억력·인지 | (국문) 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 (영문) May help to improve cognitive function affected… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-54.md
 - 제2025-53호 | 강황추출물 | (주)알피바이오 | 2025.10.16 | 기억력·인지 | (국문) 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 (영문) May help to improve cognitive function affected… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-53.md
 - 제2025-52호 | 지초추출분말 | 주식회사 데이젠 | 2025.10.16 | 근력 | (국문) 노화로 인해 감소 될 수 있는 근력 유지에 도움을 줄 수 있음 (영문) May help to maintain muscle strength which c… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-52.md
 - 제2025-51호 | 강황추출물 | (주)뉴트리원 | 2025.10.16 | 기억력·인지 | (국문) 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 (영문) May help to improve cognitive function affected… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-51.md
-- 제2025-50호 | 홀리바질추출물 | (주) 뉴트리 | 2025.09.04 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-50.md
+- 제2025-50호 | 홀리바질추출물 | (주) 뉴트리 | 2025.09.04 | 스트레스 | 스트레스로 인한 긴장완화에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-50.md
 - 제2025-49호 | 홍어껍질콜라겐펩타이드 | 영산홍어(주) | 2025.09.04 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-49.md
-- 제2025-48호 | 테트라셀미스추이건조분말 | (주)미래생명자원 | 2025.09.04 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-48.md
+- 제2025-48호 | 테트라셀미스추이건조분말 | (주)미래생명자원 | 2025.09.04 | 눈 건강 | 건조한 눈을 개선하여 눈 건강에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-48.md
 - 제2025-47호 | Akkermansia muciniphila EB-AMDK19 열처리배양건조물 | 동아제약(주) | 2025.09.04 | 미분류 | (국문) 기관·기관지 상태(기침) 개선에 도움을 줄 수 있음 (영문) May help to improve trachea·bronchi condition (cou… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-47.md
 - 제2025-46호 | Akkermansia muciniphila EB-AMDK19 열처리배양건조물 | (주)엔테로바이옴 | 2025.09.04 | 미분류 | (국문) 기관·기관지 상태(기침) 개선에 도움을 줄 수 있음 (영문) May help to improve trachea·bronchi condition (cou… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-46.md
 - 제2025-45호 | 녹용유산균발효분말 | (주)에치와이 | 2025.09.04 | 장 건강, 근력 | (국문) 노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음 (영문) May help to maintain muscle strength which ca… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-45.md
-- 제2025-44호 | 백출양춘사추출복합물 | 주식회사 뉴온 | 2025.09.04 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-44.md
+- 제2025-44호 | 백출양춘사추출복합물 | 주식회사 뉴온 | 2025.09.04 | 체지방 | 체지방 감소에 도움을 줄 수 있음 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-44.md
 - 제2025-43호 | Lacticaseibacillus paracasei subsp. paracasei 327(K-1) 열처리배양건조물 | 주식회사 씨에이치랩스 | 2025.09.04 | 장 건강 | (국문) 배변활동 원활에 도움을 줄 수 있음 (영문) May help to improve bowel movement | 병합 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-43.md
 - 제2025-42호 | 연어코연골추출물 | (주)네이처텍 | 2025.09.04 | 관절·연골, 피부 | (국문) · 자외선에 의한 피부손상으로부터 피부 건강 유지에 도움을 줄 수 있음 · 피부 보습에 도움을 줄 수 있음 · 관절 및 연골 건강에 도움을 줄 수 있음… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-42.md
 - 제2025-41호 | 한삼덩굴추출분말(HSy2) | (주)펜즈 | 2025.07.28 | 성장 | (국문) 어린이 키성장에 도움을 줄 수 있음 (영문) May help to children grow taller | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-41.md
 - 제2025-40호 | 인디안구스베리·새싹보리추출복합물(IB Complex) | (주)에이치엘사이언스 | 2025.07.28 | 피부 | (국문) ① 피부 보습에 도움을 줄 수 있음, ② 자외선에 의해 손상된 피부 건강 유지에 도움을 줄 수 있음 (영문) ① May help to maintain… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-40.md
 - 제2025-39호 | 살라시아레티큘라타추출물 | 대한켐텍 주식회사 | 2025.07.28 | 혈당, 체지방 | (국문) · 체지방 감소에 도움을 줄 수 있음· 식후 혈당조절에 도움을 줄 수 있음 (영문) · May help to reduce body fat · May h… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-39.md
-- 제2025-38호 | 해바라기종자추출물 | (주)알피바이오 | 2025.07.28 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-38.md
-- 제2025-37호 | 병풀추출분말 | 주식회사 쓰리에이치랩스 | 2025.06.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-37.md
-- 제2025-36호 | 파비플로라생강뿌리추출물 | 닥터블릿헬스케어 주식회사 | 2025.06.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-36.md
+- 제2025-38호 | 해바라기종자추출물 | (주)알피바이오 | 2025.07.28 | 체지방 | 체지방 감소에 도움을 줄 수 있음 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-38.md
+- 제2025-37호 | 병풀추출분말 | 주식회사 쓰리에이치랩스 | 2025.06.25 | 눈 건강, 간 건강 | 노화로 인해 감소될 수 있는 황반색소밀도를 유지하여 눈 건강에 도움을 줄 수 있음 비알콜성 간손상으로부터 간 건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-37.md
+- 제2025-36호 | 파비플로라생강뿌리추출물 | 닥터블릿헬스케어 주식회사 | 2025.06.25 | 체지방 | 체지방 감소에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-36.md
 - 제2025-35호 | 루테인지아잔틴추출복합물 | 에이지바이오테라퓨틱스 주식회사 | 2025.06.25 | 눈 건강, 기억력·인지 | (국문) 노화로 인해 감소될 수 있는 황반색소밀도를 유지하여 눈 건강에 도움을 줄 수 있음 (영문) May support eye health by maintai… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-35.md
 - 제2025-34호 | 복분자추출물(RE-20) | (주)빅썸바이오 | 2025.06.25 | 콜레스테롤 | (국문) 혈중 콜레스테롤 개선에 도움을 줄 수 있음 (영문) May help to improve blood cholesterol | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-34.md
 - 제2025-33호 | 감국감태추출복합물 | (주)에스앤디 | 2025.06.25 | 미분류 | (국문) 기관·기관지 상태(기침·가래 등) 개선에 도움을 줄 수 있음 (영문) May help to improve the condition(cough·phleg… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-33.md
@@ -237,7 +238,7 @@
 - 제2025-30호 | 오미자박추출물 | (주)서흥헬스케어 | 2025.06.25 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-30.md
 - 제2025-29호 | 저분자돈태반펩타이드 | 대한켐텍 주식회사 | 2025.06.25 | 피부 | (국문) · 피부 보습에 도움을 줄 수 있음 · 자외선에 의한 피부손상으로부터 피부건강을 유지하는데 도움을 줄 수 있음 · 모발상태(윤기·탄력) 개선에 도움을… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-29.md
 - 제2025-28호 | 녹각효소분해추출물HP(NP-2007) | (주)한풍네이처팜 | 2025.06.25 | 관절·연골, 피부 | (국문) ․자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음 ․피부 보습에 도움을 줄 수 있음 ․관절 및 연골 건강에 도움을 줄 수 있… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-28.md
-- 제2025-27호 | 히알루론산 | 주영엔에스(주) | 2025.05.12 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-27.md
+- 제2025-27호 | 히알루론산 | 주영엔에스(주) | 2025.05.12 | 관절·연골 | 관절 건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-27.md
 - 제2025-26호 | 라임과피추출물 | 주식회사 뉴트라잇 | 2025.05.12 | 수면 | (국문) 수면의 질 개선에 도움을 줄 수 있음 (영문) May help to improve sleep quality | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-26.md
 - 제2025-25호 | 모로오렌지추출분말(Morosil®) | 주식회사 비티씨 오송공장 | 2025.05.12 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-25.md
 - 제2025-24호 | 덖음귤피추출분말(JRC) | (주)알피바이오 | 2025.05.12 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-24.md
@@ -247,10 +248,10 @@
 - 제2025-20호 | 대두배아유산균발효물(SE5-OH) | 한국오츠카제약(주) | 2025.05.12 | 장 건강, 갱년기, 여성 건강 | (국문) 갱년기 여성 건강에 도움을 줄 수 있음 (영문) May help to maintain female health in menopause | 병합 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-20.md
 - 제2025-19호 | 사탕수수왁스알코올(폴리코사놀) | (주)네이처스원 | 2025.05.12 | 콜레스테롤 | 혈중 콜레스테롤 수치 개선에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-19.md
 - 제2025-18호 | 헛개나무과병·오미자박추출복합물 | (주) 엔에스쇼핑 | 2025.03.28 | 간 건강 | (국문) 간 건강에 도움을 줄 수 있음 (영문) May help to protect liver | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-18.md
-- 제2025-17호 | 호로파종자추출물 | 주영엔에스(주) | 2025.03.26 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-17.md
+- 제2025-17호 | 호로파종자추출물 | 주영엔에스(주) | 2025.03.26 | 갱년기, 여성 건강 | 갱년기 여성 건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-17.md
 - 제2025-16호 | 단삼주정추출분말(SAGX) | 주식회사 큐롬바이오사이언스 | 2025.03.26 | 미분류 | (국문) 전립선 건강의 유지에 도움을 줄 수 있음 (영문) May help to maintain healthy prostate | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-16.md
 - 제2025-15호 | L. mucosae NK41과 B. longum NK46의 프로바이오틱스 복합물(NVP-2106) | 주식회사 엔비피헬스케어 | 2025.03.26 | 장 건강, 기억력·인지 | (국문) 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음 (영문) May help to improve cognitive function affected… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-15.md
-- 제2025-14호 | 보스웰리아추출물(FJH-BS) | 주식회사 프롬바이오 익산공장 | 2025.03.26 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-14.md
+- 제2025-14호 | 보스웰리아추출물(FJH-BS) | 주식회사 프롬바이오 익산공장 | 2025.03.26 | 관절·연골 | 관절 건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-14.md
 - 제2025-13호 | 프로폴리스망고스틴껍질복합물 | (주)메디바이오랩 | 2025.03.26 | 미분류 | (국문) 잇몸상태 완화에 도움을 줄 수 있음 (영문) May help to relieve gum’s condition | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-13.md
 - 제2025-12호 | 헛개나무과병·오미자박추출복합물 | 주식회사뉴트라코어 | 2025.03.26 | 간 건강 | (국문) 간 건강에 도움을 줄 수 있음 (영문) May help to protect liver | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-12.md
 - 제2025-11호 | 밀배유추출물 | (주)그린스토어 | 2025.03.26 | 피부 | 피부보습에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-11.md
@@ -265,15 +266,15 @@
 - 제2025-2호 | 장미꽃잎추출물(NOVAROSE®) | 주식회사 노바웰스 | 2025.02.10 | 피부 | 자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음, 피부 보습에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-2.md
 - 제2025-1호 | 프로바이오틱스(Lactiplantibacillus plantarum KC3)·익모초추출복합물(CKDB-315) | (주)종근당바이오 | 2025.02.10 | 장 건강 | 호흡기(기관∙기관지) 건강에 도움을 줄 수 있음 | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2025-1.md
 - 제2024-40호 | 황칠나무잎·줄기추출물 | (주)휴온스엔 | 2024.12.20 | 기억력·인지 | 인지기능개선에 도움을 줄 수 있음 | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-40.md
-- 제2024-39호 | 유산균발효대두분말 | 코스맥스엔비티(주) | 2024.12.20 | 장 건강 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-39.md
+- 제2024-39호 | 유산균발효대두분말 | 코스맥스엔비티(주) | 2024.12.20 | 장 건강 | 위 점막을 보호하여 위 건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-39.md
 - 제2024-38호 | 유산균발효대두분말 | (주)비전바이오켐 | 2024.12.20 | 장 건강 | 위 점막 보호를 통해 위 불편감 개선에 도움을 줌 | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-38.md
 - 제2024-37호 | 털부처꽃추출물 | (주)바이오포트코리아 | 2024.12.20 | 체지방 | (국문) 체지방 감소에 도움을 줄 수 있음 (영문) May help to reduce body fat | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-37.md
 - 제2024-36호 | 산딸기·왕느릅나무·치자추출복합물 | (주)화인에프티 | 2024.12.20 | 미분류 | (국문) 위 점막을 보호하여 위 건강에 도움을 줄 수 있음 (영문) May help to maintain healthy stomach by protecting… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-36.md
 - 제2024-35호 | 저분자콜라겐펩타이드 | (주)에이치엔아이 | 2024.12.20 | 피부 | 자외선에의한 피부손상으로부터 피부건강을 유지하는데 도움을 줄 수 있음, 피부 보습에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-35.md
 - 제2024-34호 | 저분자콜라겐펩타이드 | 주식회사 씨에이치랩스 | 2024.12.20 | 피부 | 자외선에의한 피부손상으로부터 피부건강을 유지하는데 도움을 줄 수 있음 / 피부 보습에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-34.md
 - 제2024-33호 | 홍삼추출효소처리분말 | (주)비티진 | 2024.11.20 | 혈압 | 혈압조절에 도움을 줄 수 있음 | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-33.md
-- 제2024-32호 | 보스웰리아추출물 | 코스맥스바이오(주) | 2024.11.20 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-32.md
-- 제2024-31호 | Lactiplantibacillus plantarum PBS067 등 프로바이오틱스 복합물(PBS) | (주)신우코퍼레이션 | 2024.11.20 | 장 건강 | 기능성 문구 미기재 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-31.md
+- 제2024-32호 | 보스웰리아추출물 | 코스맥스바이오(주) | 2024.11.20 | 관절·연골 | 관절건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-32.md
+- 제2024-31호 | Lactiplantibacillus plantarum PBS067 등 프로바이오틱스 복합물(PBS) | (주)신우코퍼레이션 | 2024.11.20 | 피부, 장 건강 | 피부 보습에 도움을 줄 수 있음 자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-31.md
 - 제2024-30호 | 아쉬아간다추출물(Sensoril®) | 주식회사 노바렉스 | 2024.11.20 | 스트레스 | (국문) 스트레스로 인한 긴장완화에 도움을 줄 수 있음 (영문) May help to relieve stress | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-30.md
 - 제2024-29호 | 저분자유청펩타이드 | 주영엔에스(주) | 2024.11.20 | 체지방, 근력 | (국문)․노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음 ․근력운동과 병행 시 체지방 감소에 도움을 줄 수 있음 ․노화로 인해 감소될 수 있는 근기… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-29.md
 - 제2024-28호 | 참당귀황기추출복합물(SHPro®) | (주)서흥헬스케어 | 2024.11.20 | 미분류 | (국문) 전립선 건강의 유지에 도움을 줄 수 있음 (영문) May help to maintain healthy prostate | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-28.md
@@ -307,7 +308,7 @@
 - 제2024-1호 | 황해쑥추출분말 | 풍림무약(주) | 2024.01.10 | 미분류 | 위점막을 보호하여 위건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2024-1.md
 - 제2023-44호 | 당귤농축분말(ROCH) | 주식회사 비티씨 오송공장 | 2023.12.29 | 피부 | 자외선에 의한 피부손상으로부터 피부건강을 유지하는데 도움을 줄 수 있음, 피부 보습에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2023-44.md
 - 제2023-43호 | 참나리추출분말 | (주)에치와이 | 2023.12.29 | 관절·연골 | 관절 및 연골건강에 도움을 줄 수 있음 | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2023-43.md
-- 제2023-42호 | 유크림농축분말 | 매일유업(주)아산공장 | 2023.12.29 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2023-42.md
+- 제2023-42호 | 유크림농축분말 | 매일유업(주)아산공장 | 2023.12.29 | 피부 | 피부 보습에 도움을 줄 수 있음 자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음 | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2023-42.md
 - 제2023-41호 | 발효굴추출물(FSO) | (주)엘지생활건강 | 2023.12.29 | 근력, 성장 | 근력 성장에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2023-41.md
 - 제2023-40호 | 두충우슬추출복합물(KGC08EA) | (주)한국인삼공사 | 2023.12.29 | 갱년기, 남성 건강 | (국문) 갱년기 남성의 건강에 도움을 줄 수 있음 (영문) May help to maintain male health in menopause | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2023-40.md
 - 제2023-39호 | 발효굴추출물(FSO) | (주)마린바이오프로세스 | 2023.12.29 | 근력 | 근력 개선에 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2023-39.md
@@ -450,7 +451,7 @@
 - 제2019-17호 | 차즈기추출물 | 코스맥스바이오(주) | 2019.08.14 | 피로 | (국문) 눈의 피로도 개선에 도움을 줄 수 있음 (영문) May help to improve eye fatigue | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-17.md
 - 제2019-16호 | 루테인지아잔틴복합추출물 | 고려은단(주) | 2019.07.05 | 눈 건강, 기억력·인지 | - | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-16.md
 - 제2019-15호 | 호로파종자추출물(TestofenⓇ) | 주식회사 비티씨 오송공장 | 2019.07.05 | 갱년기, 남성 건강 | 서류 제출 예정. | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-15.md
-- 제2019-14호 | 그린세라-F (인동덩굴꽃봉오리추출물) | 주식회사 녹십자웰빙 | 2019.07.05 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-14-1057.md
+- 제2019-14호 | 그린세라-F (인동덩굴꽃봉오리추출물) | 주식회사 녹십자웰빙 | 2019.07.05 | 미분류 | (국문) 위 점막을 보호하여 위 건강에 도움을 줄 수 있음 (영문) May help to maintain healthy stomach by protecting… | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-14-1057.md
 - 제2019-13호 | 쑥부쟁이추출분말 | 국립농업과학원본원동 | 2019.07.05 | 면역 | - | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-13.md
 - 제2019-12호 | 피쉬 콜라겐펩타이드 | 주영엔에스(주) | 2019.07.05 | 피부 | 자외선에 의한 피부손상으로부터 피부건강을 유지하는데 도움을 줄 수 있음 | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-12.md
 - 제2019-11호 | 오가피열매50%주정추출물건조엑스 | 대화제약(주) | 2019.07.05 | 혈압 | 혈압조절에 도움을 줌 | 병합 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-11.md
@@ -684,7 +685,7 @@
 - 제2010-66호 | 은행잎추출물 | (주)주피터인터내셔널 | 2010.12.31 | 기억력·인지 | 성인의 기억력 개선에 도움을 줄 수 있음 (기타기능II) 혈행 개선에 도움을 줄 수 있음 (기타기능II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-66.md
 - 제2010-64호 | 은행잎추출물 | (주)더써머스 | 2010.12.31 | 기억력·인지 | 인의 기억력 개선에 도움을 줄 수 있음 (기타기능II) 혈행 개선에 도움을 줄 수 있음 (기타기능II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-64.md
 - 제2010-63호 | 은행잎 추출물 | (주)대덕약업 | 2010.12.31 | 기억력·인지 | 성인의 기억력 개선에 도움을 줄 수 있음 (기타기능II) 혈행 개선에 도움을 줄 수 있음 (기타기능II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-63.md
-- 제2017-10호 | 복분자추출분말 | (주)리즈바이오텍 | 2010.12.24 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-10.md
+- 제2017-10호 | 복분자추출분말 | (주)리즈바이오텍 | 2010.12.24 | 간 건강 | 간 건강에 도움을 줄 수 있음 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-10.md
 - 제2010-62호 | 복분자추출분말 | (주)리즈바이오텍 | 2010.12.24 | 간 건강 | (국문) 간 건강에 도움을 줄 수 있음(기타기능Ⅱ) | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-62.md
 - 제2010-61호 | 녹차추출물 | (주)더써머스 | 2010.12.16 | 체지방 | 체지방 감소에 도움을 줄 수 있음(기타기능 II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-61.md
 - 제2010-59호 | 지초추출물 | (주)뉴트렉스테크놀러지 | 2010.12.16 | 피부 | 피부보습에 도움을 줄 수 있음(기타기능Ⅱ) | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-59.md
@@ -697,7 +698,7 @@
 - 제2010-50호 | L-카르니틴 타르트레이트 | 대상(주)건강사업본부 | 2010.11.05 | 체지방 | 체지방 감소에 도움을 줄 수 있음 (기타기능 Ⅱ) | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-50.md
 - 제2010-49호 | 녹차추출물 | (주)대덕약업 | 2010.11.01 | 체지방 | 체지방 감소에 도움을 줄 수 있음(기타기능 II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-49.md
 - 제2010-48호 | 소엽추출물 | (주)한국메디 | 2010.11.01 | 면역 | 면역 과민반응 개선에 도움을 줄 수 있으나 인체에서의 확인이 필요함(기타기능III) | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-48.md
-- 제2017-8호 | 전칠삼추출물 등 복합물 | (주)오스코텍 | 2010.10.26 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-8.md
+- 제2017-8호 | 전칠삼추출물 등 복합물 | (주)오스코텍 | 2010.10.26 | 관절·연골 | 관절건강에 도움을 줄 수 있음(기타기능II) | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-8.md
 - 제2010-47호 | 전칠삼추출물 등 복합물 | (주)오스코텍 | 2010.10.26 | 관절·연골 | 관절건강에 도움을 줄 수 있음(기타기능II) | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-47.md
 - 제2010-46호 | 밀크씨슬 추출물(Milk Thistle Extract) | 진용내츄럴 | 2010.10.26 | 간 건강 | 간 건강에 도움을 줄 수 있음(기타기능II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-46.md
 - 제2010-45호 | Dimethylsulfone(MSM) | 아사히고도(주)서울영업소 | 2010.10.26 | 관절·연골 | 관절 건강에 도움을 줄 수 있음(기타기능II) | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-45.md
@@ -708,7 +709,7 @@
 - 제2010-36호 | 유단백가수분해물(락티움) | 씨제이주식회사 | 2010.09.02 | 스트레스 | 스트레스로 인한 긴장 완화에 도움을 줄 수 있음 (기타기능 Ⅱ) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-36.md
 - 제2010-40호 | 석류효소처리추출물 | (주)에이치엘사이언스 | 2010.08.30 | 갱년기, 여성 건강 | 갱년기 여성의 건강에 도움을 줄 수 있음(생리활성기능 2등급) | I-0040 단독 | 활성(수입신고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-40-868.md
 - 제2010-39호 | 크랜베리 추출물 | 주식회사 노바렉스 | 2010.08.30 | 미분류 | 요로에 유해균 흡착 억제로 요로건강에 도움을 줄 수 있음(생리활성기능 2등급) | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-39.md
-- 제2017-7호 | HK표고버섯균사체 | (주)HK바이오텍 | 2010.07.15 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-7.md
+- 제2017-7호 | HK표고버섯균사체 | (주)HK바이오텍 | 2010.07.15 | 간 건강 | 간 건강에 도움을 줄 수 있음(생리활성기능 2등급) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-7.md
 - 제2010-35호 | HK표고버섯균사체 | (주)HK바이오텍 | 2010.07.15 | 간 건강 | 간 건강에 도움을 줄 수 있음(생리활성기능 2등급) | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-35.md
 - 제2010-30호 | 밀크씨슬추출물 | 권우인베스트(주) | 2010.07.12 | 간 건강 | “간 건강에 도움을 줄 수 있음” (기타기능II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-30.md
 - 제2010-29호 | 밀크씨슬추출물 | 아사히고도(주)서울영업소 | 2010.07.12 | 간 건강 | “간 건강에 도움을 줄 수 있음” (기타기능II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-29.md
@@ -717,7 +718,7 @@
 - 제2010-31호 | 은행잎 추출물 | 동우약품(주) | 2010.07.01 | 기억력·인지 | 1) 성인의 기억력 개선에 도움을 줄 수 있음 (기타기능II) 2) 혈행 개선에 도움을 줄 수 있음 (기타기능II) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-31.md
 - 제2010-28호 | 피카오프레토 분말 등 복합물(ClearGuardTM) | 한국암웨이(주) | 2010.07.01 | 미분류 | 과민반응에 의한 코 상태 개선에 도움을 줄 수 있음(기타Ⅱ) | 병합 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-28.md
 - 제2010-27호 | 회화나무 열매 추출물 | 주식회사 노바렉스 | 2010.05.31 | 갱년기, 여성 건강 | 갱년기 여성의 건강에 도움을 줄 수 있음(생리활성기능 2등급) | I-0040 단독 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-27.md
-- 제2017-23호 | (원료명 미표기) | (주)안지오랩 | 2010.05.25 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-23.md
+- 제2017-23호 | (원료명 미표기) | (주)안지오랩 | 2010.05.25 | 체지방 | 체지방 감소에 도움을 줄 수 있음(생리활성기능 2등급) | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2017-23.md
 - 제2010-24호 | 레몬 밤 추출물 혼합분말 | (주)안지오랩 | 2010.05.25 | 체지방 | 체지방 감소에 도움을 줄 수 있음(생리활성기능 2등급) | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-24.md
 - 제2010-25호 | AP 콜라겐 효소분해 펩타이드 | (주)아모레퍼시픽 | 2010.05.20 | 피부 | (국문) 피부 보습에 도움을 줄 수 있음, 자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음 (영문) May help to moistu… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-25.md
 - 제2010-21호 | 발효생성아미노산 복합물 | 씨제이웰케어 | 2010.05.04 | 피로 | 지구성 운동 시 피로개선에 도움을 줄 수 있음(기타기능Ⅱ) | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2010-21.md
@@ -937,7 +938,7 @@
 - 제2004-7호 | 씨제이 히비스커스 등 복합추출물 | 씨제이웰케어 | 2004.09.03 | 체지방 | "OOO*은 체지방 감소에 도움을 줄 수 있습니다." ◆ *OOO: ‘씨제이히비스커스복합추출물’이 섭취량 이상 함유된 제품명 ◆ 인체시험에서 체지방 감소에 도움… | 병합 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2004-7.md
 - 제2004-3호 | 씨제이 테아닌등 복합추출물 | 씨제이(주) | 2004.07.31 | 기억력·인지 | “기억력 개선에 도움을 줄 수도 있으나 아직은 과학적 근거가 부족합니다” (동물시험을 통하여 기억력을 개선시키는 데 도움이 됨을 확인하였으나 인체시험에서는 확인… | I-0040 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2004-3.md
 - 제2004-2호 | 자일리톨 | 다니스코뉴트리션앤드바이오싸이언스코리아 유한회사 | 2004.07.02 | 구강, 성장 | ◆ “충치발생위험감소” ◆ “자일리톨은 충치발생위험감소에 도움을 줍니다.” ◆ “자일리톨은 플라그 감소, 산생성 억제, 충치균 성장을 저해시켜 충치발생위험을 감… | 병합 | 활성(제조+수입) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2004-2.md
-- 제2004-1호 | (원료명 미표기) | 원니스바이오 | 2004.07.02 | 미분류 | 기능성 문구 미기재 | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2004-1-1439.md
+- 제2004-1호 | (원료명 미표기) | 원니스바이오 | 2004.07.02 | 혈압 | (국문) 혈압을 조절하는데 도움을 줄 수 있음 (영문) May help to maintain healthy blood pressure | I-0040 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2004-1-1439.md
 - 제2021-5호 | B. breve IDCC 4401 열처리배양건조물(BBR®) | 업체 미표기 | 미표기 | 콜레스테롤 | (국문) 혈중 콜레스테롤 개선에 도움을 줄 수 있음 (영문) May help to reduce blood cholesterol levels | I-0050 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2021-5-1612.md
 - 제2019-14호 | 인동덩굴꽃봉오리추출물(그린세라-F) | 업체 미표기 | 미표기 | 미분류 | (국문) 위 점막을 보호하여 위 건강에 도움을 줄 수 있음 (영문) May help to maintain healthy stomach by protecting… | I-0050 단독 | 활성(품목제조보고) | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2019-14-1611.md
 - 제2014-6호 | 중쇄지방산(MCFA)함유 유지 | 업체 미표기 | 미표기 | 체지방 | (국문) 이 제품은 중쇄지방산을 함유하고 있어 다른 식용유와 비교하였을 때 체지방 증가가 적을 수 있음(생리활성기능 2등급) (영문) May help to re… | I-0050 단독 | 미확인 | https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2014-6.md

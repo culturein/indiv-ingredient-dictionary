@@ -185,6 +185,9 @@ td.col-company .company-link{display:block;overflow:hidden;text-overflow:ellipsi
 .quote-block:last-child{margin-bottom:0}
 .quote-block h3{font-family:"Noto Sans CJK KR","Noto Sans KR",sans-serif;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em;margin:0 0 5px}
 .quote-block p{font-size:15.5px;line-height:1.75}
+.quote-block p.sup-note{font-size:12.5px;line-height:1.55;color:var(--muted);margin:7px 0 0;overflow-wrap:anywhere}
+.quote-block p.sup-note a{color:var(--link)}
+.badge.fn-missing{font-size:11px;padding:2px 7px;vertical-align:middle}
 .callout{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:11px;padding:11px 14px;margin-top:12px}
 .trace-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 table.trace{width:100%;border-collapse:collapse;font-size:12.5px}
