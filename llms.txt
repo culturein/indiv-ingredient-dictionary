@@ -1,0 +1,45 @@
+# 개별인정형 건강기능식품 원료 데이터 사전
+
+> 식품안전나라 공공API I-0040·I-0050을 병합·정제한 개별인정형 건강기능식품 기능성 원료 806건을 검색·열람할 수 있도록 정리한 공개 데이터 사전. 공개 인허가 통계·정보 정리이며 의학적 진단·처방·효능 보증이 아닙니다.
+
+- 데이터 기준일: 최신 인정일 2026-11-25 · 원천 동기화 2026-12-11 · 생성일 2026-12-20
+- 원천 출처: 식품안전나라 공공API I-0040(건강기능식품 기능성 원료 인정 현황) · I-0050(건강기능식품 기능성 원료 인정 현황 상세) 병합 정제본
+- 라이선스: 식품안전나라 공공데이터 재구성 · 상업적 이용 조건은 원천 공공데이터포털 이용허락범위 확인 필요
+
+## 핵심 통계
+
+- 총 인정 원료: 806건 (I-0040 788건 + I-0050 457건 → 병합 439건, I-0040 단독 349건, I-0050 단독 18건)
+- 인정 업체: 389곳 (업체명 표기 788건, 미표기 18건)
+- 인정 기간: 2004–2026년 (2004-07-02 ~ 2026-11-25)
+- 최다 인정 연도: 2009년 82건
+- 최근 5년(2022–2026): 243건 (30.15%)
+- 최근 5년 활성 원료: 687건 (85.24%) — 제조+수입 386 · 품목제조보고만 206 · 수입신고만 95 · 미확인 119건 (점검 기준일 2026-12-20; 최근 5년 창 2021-12-20 ~ 2026-12-20)
+- 활성 점검 범위·한계: 건강기능식품 품목제조신고(I0030) 중 보고일자 2021-12-20~2026-12-20 27,932건, 건강기능식품 생산실적 2025년 46,271건, 수입신고 수입량 2026년 1~12월 스냅샷 541,016건(품목명 160,846개)을 대조했습니다. 데이터 미보유 기간(2021~2024년 생산실적, 2025년 이전 수입신고)과 원료명 표기 차이로 실제로는 유통·수입 중이어도 '미확인'으로 표시될 수 있습니다.
+- 기능성 키워드 상위: 체지방 122건, 피부 86건, 기억력·인지 69건, 관절·연골 68건, 장 건강 64건, 눈 건강 46건
+- 업체 상위: 주식회사 노바렉스 28건, 주영엔에스(주) 26건, (주)대덕약업 20건, 씨제이제일제당(주) 15건, 대한켐텍 주식회사 13건
+
+## 주요 페이지
+
+- [전체 목록·검색 (HTML)](https://culturein.github.io/indiv-ingredient-dictionary/index.html): KPI·연도별 차트·기능성/연도 필터·806건 전체 목록
+- [전체 요약 (Markdown)](https://culturein.github.io/indiv-ingredient-dictionary/index.md): 핵심 지표·연도별/기능성별/업체별 통계·806건 .md 링크 목록
+- [연도별 인정 추이 (HTML)](https://culturein.github.io/indiv-ingredient-dictionary/stats/yearly.html) · [Markdown](https://culturein.github.io/indiv-ingredient-dictionary/stats/yearly.md)
+- [최근 5년 활성 상태 점검 (HTML)](https://culturein.github.io/indiv-ingredient-dictionary/stats/active.html) · [Markdown](https://culturein.github.io/indiv-ingredient-dictionary/stats/active.md): 활성/미확인 분포·연도별 활성률·업체별 활성 건수·커버리지 한계
+- [활성만 보기](https://culturein.github.io/indiv-ingredient-dictionary/index.html?status=active) · [미확인만 보기](https://culturein.github.io/indiv-ingredient-dictionary/index.html?status=inactive)
+- [인정업체별 보유 원료 순위 (HTML)](https://culturein.github.io/indiv-ingredient-dictionary/stats/companies.html) · [Markdown](https://culturein.github.io/indiv-ingredient-dictionary/stats/companies.md)
+- [기능성 키워드별 집계 (HTML)](https://culturein.github.io/indiv-ingredient-dictionary/stats/functions.html) · [Markdown](https://culturein.github.io/indiv-ingredient-dictionary/stats/functions.md)
+- [전체 본문 (llms-full.txt)](https://culturein.github.io/indiv-ingredient-dictionary/llms-full.txt): 핵심 통계 + 806건 원료 컴팩트 인덱스
+
+## 데이터 파일
+
+- [data/summary.json](https://culturein.github.io/indiv-ingredient-dictionary/data/summary.json): 메타·KPI·연도/기능성/업체 집계·806건 요약 리스트(JSON)
+- [data/yearly.csv](https://culturein.github.io/indiv-ingredient-dictionary/data/yearly.csv): 연도별 인정 건수·비중(CSV)
+- [robots.txt](https://culturein.github.io/indiv-ingredient-dictionary/robots.txt) · [sitemap.xml](https://culturein.github.io/indiv-ingredient-dictionary/sitemap.xml)
+
+## 개별 원료 문서
+
+각 원료는 `items/<slug>.html`과 `items/<slug>.md` 쌍으로 제공됩니다. slug는 인정번호 기반(예: `ind-2026-30`)이며 중복·번호 미상은 `-<DB id>`를 붙입니다.
+전체 806건 링크 목록은 [index.md](https://culturein.github.io/indiv-ingredient-dictionary/index.md)에 있습니다. 개별 원료 Markdown URL 예시: https://culturein.github.io/indiv-ingredient-dictionary/items/ind-2026-41.md
+
+## 면책 고지
+
+본 사이트는 공개 인허가 통계·정보 정리이며 의학적 진단·처방·효능 보증이 아닙니다. 원료의 섭취·복용 전에는 의사·약사 등 전문가와 상담하시기 바랍니다. 식품안전나라 공공데이터 재구성 · 상업적 이용 조건은 원천 공공데이터포털 이용허락범위 확인 필요.
